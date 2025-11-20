@@ -2,20 +2,20 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-11-18T10:33:46 IST" name="Default suite" finished-at="2025-11-18T10:34:33 IST" duration-ms="47400">
+  <suite started-at="2025-11-19T10:45:10 IST" name="Default suite" finished-at="2025-11-19T10:45:48 IST" duration-ms="38958">
     <groups>
     </groups>
-    <test started-at="2025-11-18T10:33:46 IST" name="Default test" finished-at="2025-11-18T10:34:33 IST" duration-ms="47400">
+    <test started-at="2025-11-19T10:45:10 IST" name="Default test" finished-at="2025-11-19T10:45:48 IST" duration-ms="38958">
       <class name="tests.Quicklinks">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.Quicklinks@16c3ca31]" started-at="2025-11-18T10:33:46 IST" name="setup" finished-at="2025-11-18T10:33:55 IST" duration-ms="9680" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.Quicklinks@2d195ee4]" started-at="2025-11-19T10:45:10 IST" name="setup" finished-at="2025-11-19T10:45:21 IST" duration-ms="11488" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="Click_Quicklinks()[pri:0, instance:tests.Quicklinks@16c3ca31]" started-at="2025-11-18T10:33:55 IST" name="Click_Quicklinks" finished-at="2025-11-18T10:34:33 IST" duration-ms="37216" status="PASS">
+        <test-method signature="Click_Quicklinks()[pri:0, instance:tests.Quicklinks@2d195ee4]" started-at="2025-11-19T10:45:21 IST" name="Click_Quicklinks" finished-at="2025-11-19T10:45:48 IST" duration-ms="26842" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Click_Quicklinks -->
-        <test-method is-config="true" signature="quite()[pri:0, instance:tests.Quicklinks@16c3ca31]" started-at="2025-11-18T10:34:33 IST" name="quite" finished-at="2025-11-18T10:34:33 IST" duration-ms="451" status="PASS">
+        <test-method is-config="true" signature="quite()[pri:0, instance:tests.Quicklinks@2d195ee4]" started-at="2025-11-19T10:45:48 IST" name="quite" finished-at="2025-11-19T10:45:48 IST" duration-ms="576" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- quite -->
